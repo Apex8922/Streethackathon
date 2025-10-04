@@ -1,0 +1,76 @@
+What our website offers:
+ Systematic identification
+ We will be implementing a feature to allow 
+street vendors to easily present their shop on 
+the website for ease of use and accessibility 
+we also implemented a function to pre order 
+some of the stuff from the store, SO that we 
+can have a easy time.
+ Free to use
+ While envisioning Viksit Bharat we need to 
+1
+ 2 Stock analysis
+ 3
+ take account for accessibility and ease of use 
+because if anything isn't accessible easily it 
+wouldn’t have a major impact on the state of 
+any matter therefore with a free and easy to 
+use service we are envisioning a Bharat 
+where the lifes of Normal people and street 
+Our website also offers an easy way for 
+vendors to easily update the stock 
+accordingly to the items they have 
+available making it easier for both 
+increasing the sales and a quality of life 
+for the buyers.
+ Vendors 
+Why our web service ?
+ 1 Focus to ease of access and accessibility
+ Our web service will be a web service made 
+for use of street vendors so it needs to be 
+easy accessible and operated by anyone. 
+With high focus on ease of access.
+ 3 Why might we ?
+ We are doing this to prove that even the 
+smallest jobs/work in our life can be 
+improved a lot with technology as this will 
+not only increase the sales of the goods 
+which will result in supporting economy but 
+will also make it easier for the buyers to find 
+the goods through the stock system where 
+vendors can edit the stock accordingly to 
+what is available in their shop.
+ 2 Open submissons
+ We will be hearing each and every individual 
+who are using our web service and will try to 
+fit the needs of everyone at last this is a 
+service for all of us the buyers and the sellers
+ 4 Development in the early stages
+ We will be powering this website up with 
+reach typescript for a professional looking 
+frontend and a highly advanced backend 
+with Neon Postrge sequencing language 
+(PSQL) database as of now we will only be 
+using free services for deployment which 
+may result in some databse error which is 
+why with neon psql even the free tier is 
+gonna be able to handle quite a lot. 
+Overview on Website:
+ As mentioned before in the early days our main focus will be to make it with free 
+instances like render for deployment and neon PSQL for a database but as we move 
+on and see it struggling either to handle data or showing any error we will not be 
+hesitant to push it further with either a paid plan or with just a improved version of 
+the database. 
+About the features, We will be including a dashboard where different vendors can sign in using 
+there separated created Id's and manage their stock right of the bat change the quantity of different 
+vegetables or even add new ones we will give total freedom to what option they can add and they 
+can also list the prices. After vendors upload that on their dashboard it will show up in the store 
+section which we can navigate through a sidebar and also filter what vegetables we need and also 
+filter through prizes and buyers can also preorder stuffs beforehand so that they don’t need to 
+worry about crowded areas, At last I want to mention that buyers and sellers can make their own 
+accounts on the login page either selecting buyer or seller we wont be asking for gmail just the 
+username they desire and password but due to account cloning and other issues we might have to 
+add mail verification in the future. And not only the vendors anyone can open any desired shop and 
+list their shop name and items they sell in the create shop tab accessed through the sidebar even 
+though our main focus are the street vendors even some high end shops can use this to their 
+advantage
